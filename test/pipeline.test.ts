@@ -48,6 +48,10 @@ describe("guardrails", () => {
   it("catches a leaked api key in the answer", () => {
     expect(checkAnswer("His key is sk-abcdef0123456789xyz").ok).toBe(false);
   });
+
+  it("allows a citation whose ID contains the API key prefix inside a word", () => {
+    expect(checkAnswer("He compared tool choices with the expected path. [helpdesk-agent-evaluation]").ok).toBe(true);
+  });
 });
 
 describe("retrieval", () => {

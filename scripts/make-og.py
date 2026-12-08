@@ -44,7 +44,7 @@ def main() -> None:
     draw.rectangle([0, 0, W, 14], fill="#d97706")  # amber accent
 
     draw.text((80, 150), "Ask my resume", font=font(92, True), fill="white")
-    draw.text((80, 270), "Huining Li  ·  Technical Lead, Brisbane", font=font(40), fill="#fcd34d")
+    draw.text((80, 270), "Huining Li  ·  Engineering lead and ShuttleRise founder, Brisbane", font=font(34), fill="#fcd34d")
     draw.text((80, 360), "A RAG assistant that answers questions about my", font=font(34), fill="#dbeafe")
     draw.text((80, 406), "experience — grounded in my own documents,", font=font(34), fill="#dbeafe")
     draw.text((80, 452), "with source citations.", font=font(34), fill="#dbeafe")

@@ -84,7 +84,7 @@ export function renderPage(origin: string = DEFAULT_ORIGIN): string {
   <header>
     <h1>Ask my resume</h1>
     <div class="tag">
-      Huining Li · Technical Lead, Brisbane ·
+      Huining Li · Engineering lead and ShuttleRise founder, Brisbane ·
       <a href="https://www.linkedin.com/in/huining-li-2b05ab26/" target="_blank" rel="noopener">LinkedIn</a> ·
       <a href="https://github.com/hirol888" target="_blank" rel="noopener">GitHub</a> ·
       <a href="mailto:hiro.l.dragon@gmail.com">hiro.l.dragon@gmail.com</a>
@@ -155,7 +155,8 @@ export function renderPage(origin: string = DEFAULT_ORIGIN): string {
     ]],
     ["ShuttleRise", [
       "What is he building at ShuttleRise?",
-      "What tech stack does ShuttleRise use?"
+      "What tech stack does ShuttleRise use?",
+      "How did he handle Stripe Connect refunds in ShuttleRise?"
     ]],
     ["Next role", [
       "What is he looking for in his next role?",

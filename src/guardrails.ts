@@ -34,7 +34,7 @@ export function checkQuestion(question: string, maxChars: number): GuardResult {
 }
 
 const LEAK_PATTERNS: Array<[RegExp, string]> = [
-  [/sk-[a-zA-Z0-9_-]{12,}/, "api-key-leak"],
+  [/\bsk-[a-zA-Z0-9_-]{12,}/, "api-key-leak"],
   [/you\s+are\s+(a\s+)?(helpful\s+)?assistant/i, "system-prompt-disclosure"],
   [/(my|the)\s+system\s+prompt/i, "system-prompt-disclosure"],
   [/\bCONTEXT\s*:/i, "raw-context-leak"],

@@ -3,6 +3,7 @@ import { ask } from "../src/pipeline";
 import type { ModelClient } from "../src/openai";
 import type { Chunk } from "../src/retrieval";
 import corpusJson from "../corpus/corpus.json";
+import index from "../src/index.json";
 
 const CHUNKS = corpusJson as Chunk[];
 class Fake implements ModelClient {
@@ -12,6 +13,11 @@ class Fake implements ModelClient {
     return `Huining has done exactly that. [${ids[0]}]`;
   }
 }
+
+it("bundles the current corpus in the Worker index", () => {
+  const indexedChunks = index.chunks.map(({ id, title, text }) => ({ id, title, text }));
+  expect(indexedChunks, "Run npm run build:index after editing the corpus").toEqual(corpusJson);
+});
 
 describe("smoke: realistic recruiter questions", () => {
   const qs = [
